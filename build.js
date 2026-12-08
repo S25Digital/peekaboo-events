@@ -20,6 +20,7 @@ buildSync({
   minify: true,
   sourcemap: false,
   platform: "node",
+  packages: "external",
   treeShaking: true,
 });
 

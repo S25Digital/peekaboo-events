@@ -1,6 +1,6 @@
 {
   "name": "peekaboo-events",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Non-blocking React analytics hook powered by sendBeacon",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
